@@ -3,8 +3,10 @@ Naiwa calendar
 # 奶娃桌面日历1.0版本
 一款小巧的 Windows 奶娃月历。按住日历横向拖动，日期、插画和月份会一起跟着鼠标起伏，顺势翻到相邻月份。也可以点顶部箭头翻月，点「今天」回到当前日期。
 ## 下载和安装
-在本仓库的 **Releases → Assets** 下载 [`v1.0.exe`](https://github.com/hellobiyue/desktop-calendar-Naiwa/releases/download/v1.0.0/v1.0.exe)，双击后按向导安装。安装包适用于 Windows x64，已在 Windows 11 x64 上验证启动。
-电脑已有 Microsoft Edge WebView2 时，可以离线安装。缺少时，安装程序会尝试联网补装。安装包尚未签名，Windows 可能显示安全提示。
+**[打开 1.0 发布页](https://github.com/hellobiyue/desktop-calendar-Naiwa/releases/tag/v1.0.0)** · **[直接下载 Windows 安装包 v1.0.exe（约 4.4 MB）](https://github.com/hellobiyue/desktop-calendar-Naiwa/releases/download/v1.0.0/v1.0.exe)**
+
+下载无需登录 GitHub。直链打不开时，可以打开发布页，在 **Assets** 下点 `v1.0.exe`。下载完成后双击安装包，按向导安装。已在 Windows 11 x64 上验证启动。
+电脑已有 Microsoft Edge WebView2 时，下载完安装包即可离线安装。缺少时，安装程序会尝试联网补装。安装包尚未签名，Windows 可能显示安全提示。
 ## 界面截图
 | 桃桃池塘 · 月历 | 月屿夜潮 · 拖拽翻页 |
 | --- | --- |
