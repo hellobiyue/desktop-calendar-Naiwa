@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 89">
+  <defs>
+    <linearGradient id="cream"><stop stop-color="#fdf0cd"/><stop offset="1" stop-color="#f8dea2"/></linearGradient>
+    <pattern id="paper" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".45" fill="#c48f43" opacity=".24"/></pattern>
+  </defs>
+  <path fill="url(#cream)" d="M0 0h330v89H0z"/>
+  <path fill="url(#paper)" d="M0 0h330v89H0z"/>
+  <path fill="#f4d879" opacity=".37" d="M330 53c-33 0-65 4-91 12s-62 20-99 24h190z"/>
+  <path fill="none" stroke="#fff9de" stroke-width="1.5" stroke-linecap="round" d="M182 72c13-3 25-4 38-4m48 12c13-5 35-9 46-9M186 24v10m-5-5h10m112 1v10m-5-5h10"/>
+  <circle cx="207" cy="23" r="3" fill="#f4c066"/><circle cx="315" cy="52" r="3" fill="#f6c978"/>
+</svg>

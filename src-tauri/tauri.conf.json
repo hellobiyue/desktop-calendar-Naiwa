@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "桌面日历",
+  "version": "0.2.4",
+  "identifier": "com.paperpond.desktopcalendar",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://127.0.0.1:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{
+      "label": "main", "title": "桌面日历", "width": 360, "height": 360,
+      "decorations": false, "resizable": false, "maximizable": false, "visible": false
+    }],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": {
+      "../THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+      "../THIRD_PARTY_LICENSES/": "THIRD_PARTY_LICENSES/",
+      "../public/skins/milk-family/ARTWORK.md": "MILK_FAMILY_ARTWORK.md"
+    },
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "windows": {"webviewInstallMode": {"type": "embedBootstrapper", "silent": true}, "nsis": {"languages": ["SimpChinese"], "installerIcon": "icons/icon.ico", "uninstallerIcon": "icons/icon.ico"}}
+  }
+}
